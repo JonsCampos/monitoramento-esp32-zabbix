@@ -50,6 +50,10 @@ Os alertas não são gerados pelo código do ESP32. Eles dependem de *triggers* 
 
 Se a leitura do sensor falhar, o código continua enviando o último valor válido, ou `0.0` se ainda não houve leitura válida.
 
+## Documentação
+
+[Relatório do projeto](docs/relatorio-monitoramento.pdf): versão pública, sem a carta de apresentação, as matrículas, o link do formulário de avaliação e os anexos.
+
 ## Equipe
 
 - Gabriel Felipe Venâncio de Oliveira: pesquisa, compras, vídeo e documentação
